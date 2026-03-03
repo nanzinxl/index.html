@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rafaeli 💙</title>
+
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(to bottom, #cce6ff, #ffffff);
+        text-align: center;
+        overflow-x: hidden;
+    }
+
+    header {
+        background-color: #3399ff;
+        color: white;
+        padding: 30px;
+        font-size: 28px;
+        font-weight: bold;
+        box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+        color: #0066cc;
+    }
+
+    p {
+        max-width: 700px;
+        margin: 20px auto;
+        font-size: 18px;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    .card {
+        background-color: white;
+        margin: 20px auto;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,255,0.2);
+        max-width: 500px;
+    }
+
+    footer {
+        background-color: #3399ff;
+        color: white;
+        padding: 15px;
+        margin-top: 40px;
+    }
+
+    /* Fotos nos cantos */
+    .foto {
+        position: fixed;
+        width: 120px;
+        border-radius: 15px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+        border: 4px solid #66b3ff;
+    }
+
+    .top-left { top: 20px; left: 20px; }
+    .top-right { top: 20px; right: 20px; }
+    .bottom-left { bottom: 20px; left: 20px; }
+
+    /* Pétalas azuis */
+    .petala {
+        position: fixed;
+        top: -10px;
+        font-size: 20px;
+        animation: cair linear infinite;
+        opacity: 0.8;
+        color: #3399ff;
+    }
+
+    @keyframes cair {
+        0% { transform: translateY(0) rotate(0deg); }
+        100% { transform: translateY(100vh) rotate(360deg); }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Fotos -->
+<img src="foto1.jpg" class="foto top-left">
+<img src="foto2.jpg" class="foto top-right">
+<img src="foto3.jpg" class="foto bottom-left">
+
+<header>
+💙 Rafaeli 💙  
+<br>Uma Menina Incrível
+</header>
+
+<section>
+    <h2>Sobre Ela ✨</h2>
+    <p>
+        Rafaeli é uma das meninas mais incríveis que eu já consegui encontrar.
+        Ela é especial de um jeito único, tem um brilho próprio e uma energia
+        que muda o dia de qualquer pessoa.
+    </p>
+
+    <div class="card">
+        💙 Me faz bem  
+        <br><br>
+        🌊 Tem uma energia leve  
+        <br><br>
+        ✨ É uma das mais dhr que já conheci  
+        <br><br>
+        😊 Me deixa alegre toda vez que converso com ela
+    </div>
+
+    <p>
+        Conversar com você sempre melhora meu dia.
+        Seu jeito e sua vibe fazem tudo ficar mais leve.
+        Você é uma pessoa muito especial 💙
+    </p>
+</section>
+
+<footer>
+Feito com carinho 💫
+</footer>
+
+<script>
+    function criarPetala() {
+        const petala = document.createElement("div");
+        petala.classList.add("petala");
+        petala.innerHTML = "💙";
+        petala.style.left = Math.random() * 100 + "vw";
+        petala.style.animationDuration = (3 + Math.random() * 5) + "s";
+        document.body.appendChild(petala);
+
+        setTimeout(() => {
+            petala.remove();
+        }, 8000);
+    }
+
+    setInterval(criarPetala, 400);
+</script>
+
+</body>
+</html>
